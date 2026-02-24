@@ -1,0 +1,146 @@
+<style>
+    .legal-section {
+        background-color: #121212;
+        padding: 80px 10%;
+        color: #e0e0e0;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .legal-container {
+        max-width: 1100px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .legal-container h2 {
+        font-size: 2.5rem;
+        color: #ffffff;
+        margin-bottom: 10px;
+        text-transform: uppercase;
+    }
+
+    .legal-container p.subtitle {
+        color: #01579b;
+        font-weight: bold;
+        margin-bottom: 50px;
+        letter-spacing: 1px;
+    }
+
+    /* Grid Layout */
+    .legal-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+    }
+
+    /* Image Card Style */
+    .document-card {
+        background: #1a1a1a;
+        border: 1px solid #333;
+        border-radius: 12px;
+        overflow: hidden;
+        transition: all 0.4s ease;
+        position: relative;
+    }
+
+    .document-card:hover {
+        transform: translateY(-10px);
+        border-color: #01579b;
+        box-shadow: 0 10px 30px rgba(1, 87, 155, 0.3);
+    }
+
+    .img-wrapper {
+        width: 100%;
+        height: 250px;
+        overflow: hidden;
+        background-color: #000;
+    }
+
+    .img-wrapper img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain; /* Isse certificate ya document katega nahi */
+        transition: transform 0.5s ease;
+        filter: grayscale(30%); /* Subtle professional look */
+    }
+
+    .document-card:hover .img-wrapper img {
+        transform: scale(1.1);
+        filter: grayscale(0%);
+    }
+
+    /* Content inside card */
+    .doc-info {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .doc-info h3 {
+        color: #ffffff;
+        font-size: 1.2rem;
+        margin-bottom: 8px;
+    }
+
+    .doc-info p {
+        color: #888;
+        font-size: 0.9rem;
+    }
+
+    /* Trust Badge */
+    .trust-badge {
+        display: inline-block;
+        margin-top: 15px;
+        padding: 5px 15px;
+        background: rgba(1, 87, 155, 0.1);
+        color: #01579b;
+        border: 1px solid #01579b;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        font-weight: bold;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .legal-section { padding: 50px 5%; }
+        .legal-grid { grid-template-columns: 1fr; }
+    }
+</style>
+
+<section class="legal-section" id="documentaries">
+    <div class="legal-container">
+        <h2>Legal Documents & Certifications</h2>
+        <p class="subtitle">A Verified & Registered Institute You Can Trust</p>
+
+        <div class="legal-grid">
+            <div class="document-card">
+                <div class="img-wrapper">
+                    <img src="https://www.devinstitutes.in/img/a188/CMS/1883HtcowaVKMLfsmrSlider.jpeg" alt="ISO Certification">
+                </div>
+                <div class="doc-info">
+                    <h3>ISO Certified</h3>
+                    <p>Accredited for quality education standards.</p>
+                    <span class="trust-badge">✓ Verified</span>
+                </div>
+            </div>
+
+            <div class="document-card">
+                <div class="img-wrapper">
+                    <img src="https://www.devinstitutes.in/img/a188/CMS/188RysP2jkdSA6mDFySlider.jpeg" alt="Government Registration">
+                </div>
+                <div class="doc-info">
+                    <h3>Govt. Registered</h3>
+                    <p>Officially recognized by the Board of Education.</p>
+                    <span class="trust-badge">✓ Authentic</span>
+                </div>
+            </div>
+
+            
+                <div class="doc-info">
+                    <h3>Excellence Awards</h3>
+                    <p>Awarded for best practical computer training.</p>
+                    <span class="trust-badge">✓ Honored</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,155 @@
+<style>
+    /* Section Styling */
+    .pricing-section {
+        background-color: #0b0b0b;
+        padding: 60px 5%;
+        font-family: 'Segoe UI', sans-serif;
+        text-align: center;
+    }
+
+    .pricing-header h2 {
+        color: #fff;
+        font-size: 2.5rem;
+        margin-bottom: 40px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    /* Grid Layout */
+    .pricing-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    /* Card Design */
+    .price-card {
+        background: #1a1a1a;
+        border: 1px solid #333;
+        border-radius: 15px;
+        padding: 30px;
+        transition: 0.4s ease;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .price-card:hover {
+        transform: translateY(-10px);
+        border-color: #01579b;
+        box-shadow: 0 10px 30px rgba(1, 87, 155, 0.2);
+    }
+
+    .course-title {
+        color: #fff;
+        font-size: 1.6rem;
+        margin-bottom: 10px;
+    }
+
+    .course-duration {
+        color: #01579b;
+        font-weight: bold;
+        font-size: 1rem;
+        margin-bottom: 15px;
+        display: block;
+    }
+
+    .course-fee {
+        font-size: 2.2rem;
+        color: #ffffff;
+        margin-bottom: 20px;
+        font-weight: 800;
+    }
+
+    .course-fee span {
+        font-size: 0.9rem;
+        color: #777;
+    }
+
+    .features {
+        list-style: none;
+        padding: 0;
+        margin-bottom: 25px;
+        text-align: left;
+    }
+
+    .features li {
+        color: #bbb;
+        font-size: 0.9rem;
+        margin-bottom: 8px;
+    }
+
+    .features li::before {
+        content: "✔ ";
+        color: #01579b;
+    }
+
+    /* Enrol Button */
+    .enrol-btn {
+        background: transparent;
+        color: #fff;
+        border: 2px solid #01579b;
+        padding: 12px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .price-card:hover .enrol-btn {
+        background: #01579b;
+        color: white;
+    }
+</style>
+
+<section class="pricing-section">
+    <div class="pricing-header">
+        <h2>Our Professional Courses</h2>
+    </div>
+
+    <div class="pricing-grid">
+        <div class="price-card">
+            <h3 class="course-title">C.F.A.L</h3>
+            <span class="course-duration">6 Months</span>
+            <div class="course-fee">₹3,500</div>
+            <a href="dev institutes new admissionFORMS.HTML" class="enrol-btn">ENROL NOW</a>
+        </div>
+
+        <div class="price-card">
+            <h3 class="course-title">A.D.C.A</h3>
+            <span class="course-duration">12 Months</span>
+            <div class="course-fee">₹6,000</div>
+            <a href="dev institutes new admissionFORMS.HTML" class="enrol-btn">ENROL NOW</a>
+        </div>
+
+        <div class="price-card">
+            <h3 class="course-title">D.C.A.T</h3>
+            <span class="course-duration">16 Months</span>
+            <div class="course-fee">₹8,000</div>
+            <a href="dev institutes new admissionFORMS.HTML" class="enrol-btn">ENROL NOW</a>
+        </div>
+
+        <div class="price-card">
+            <h3 class="course-title">CCC</h3>
+            <span class="course-duration">6 Months</span>
+            <div class="course-fee">₹6,000</div>
+            <a href="dev institutes new admissionFORMS.HTML" class="enrol-btn">ENROL NOW</a>
+        </div>
+
+        <div class="price-card">
+            <h3 class="course-title">O Level</h3>
+            <span class="course-duration">6 Months</span>
+            <div class="course-fee">₹6,000</div>
+            <a href="dev institutes new admissionFORMS.HTML" class="enrol-btn">ENROL NOW</a>
+        </div>
+
+        <div class="price-card">
+            <h3 class="course-title">Digital Marketing</h3>
+            <span class="course-duration">3 Months</span>
+            <div class="course-fee">₹2,000</div>
+            <a href="dev institutes new admissionFORMS.HTML" class="enrol-btn">ENROL NOW</a>
+        </div>
+    </div>
+</section>
